@@ -8,7 +8,7 @@ Created by **MetroThemeEverything**, with AI assistance for implementation and d
 
 ![Metro Home banner](store-assets/banner-320x180.png)
 
-A free tile launcher for Android TV / Google TV, with square and double-wide tiles, an All Apps page, per-app media tiles, remote button assignments, transparent tiles, weather, wallpapers, and a short turnstile animation when opening apps.
+A free tile launcher for Android TV / Google TV Onn Streaming Box, with square tiles, an All Apps page, per-app media tiles, remote button assignments, transparent tiles, weather, wallpapers, and a short turnstile animation when opening apps.
 
 ## Download
 
