@@ -1,0 +1,15 @@
+build/
+dist/
+*.apk
+*.aab
+*.idsig
+*.p12
+*.jks
+*.keystore
+.env
+.env.*
+local.properties
+baseline*.json
+original-packages.txt
+*-backup.zip
+.build/

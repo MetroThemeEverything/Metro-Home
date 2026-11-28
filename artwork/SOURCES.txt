@@ -1,0 +1,7 @@
+Transparent vector marks: Netflix, Spotify, Plex, Prime Video, Twitch.
+Source: Simple Icons 11.15.0, https://github.com/simple-icons/simple-icons/tree/11.15.0/icons
+Retrieved November 24, 2026 from https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/
+Original SVG files and library license retained alongside this file.
+Android drawable conversion uses the source path data with a white fill.
+Brand names and marks remain the property of their owners; inclusion is not endorsement.
+The Internet Browser globe is a native generic pictogram authored for this launcher.
