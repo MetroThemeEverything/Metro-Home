@@ -4,7 +4,7 @@ Created by **MetroThemeEverything**, with AI assistance for implementation and d
 
 > I made this for my personal use with Codex and I like it. I figured other people might like it too. No trackers, ads, BS, or paid options. Just a clean working Metro style launcher.
 >
-> — MetroThemeEverything
+> — Taylor
 
 ![Metro Home banner](store-assets/banner-320x180.png)
 
